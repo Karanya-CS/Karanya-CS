@@ -1,18 +1,22 @@
 <div align="center">
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/> Hey, I'm Karanya C.S.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:36D1DC,50:5B86E5,100:1E3C72&text=Karanya%20C.S.&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=900&lines=AI+%26+Machine+Learning+Engineer;Full+Stack+Developer;Problem+Solver;Open+Source+Contributor;Building+Intelligent+Applications;Always+Learning+Something+New"/>
+<h1>Hi 👋 I'm Karanya C.S.</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=Welcome%20to%20My%20GitHub&fontSize=50&fontColor=ffffff&color=0:0f2027,50:203a43,100:2c5364&animation=fadeIn"/>
+<h3>
+AI & Machine Learning Engineer • Full Stack Developer • Problem Solver
+</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3500&pause=1000&color=36D1DC&center=true&vCenter=true&width=850&lines=Artificial+Intelligence+%7C+Machine+Learning;Full+Stack+Web+Developer;Building+Scalable+Applications;Always+Learning+New+Technologies;Turning+Ideas+Into+Reality"/>
 
 <p>
 
-<img src="https://komarev.com/ghpvc/?username=Karanya-CS&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=Karanya-CS&label=Profile%20Views&color=0A84FF&style=for-the-badge"/>
 
-<img src="https://img.shields.io/github/followers/Karanya-CS?style=for-the-badge&logo=github&color=blue"/>
+<img src="https://img.shields.io/github/followers/Karanya-CS?style=for-the-badge&logo=github&color=1E90FF"/>
 
-<img src="https://img.shields.io/github/stars/Karanya-CS?style=for-the-badge&logo=github&color=yellow"/>
+<img src="https://img.shields.io/github/stars/Karanya-CS?style=for-the-badge&logo=github&color=4FACFE"/>
 
 </p>
 
@@ -20,39 +24,37 @@
 
 ---
 
-# 💫 About Me
+# 👨‍💻 About Me
 
-<img align="right" width="380" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif">
+<img align="right" width="360" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif">
 
 🎓 AI & Machine Learning Undergraduate
 
 💻 Passionate Full Stack Developer
 
-🤖 Exploring Artificial Intelligence & Deep Learning
+🤖 Interested in Artificial Intelligence, Deep Learning & Computer Vision
 
-🌐 Interested in Web Technologies & Cloud Computing
+🌐 Building scalable web applications using modern technologies
 
-📊 Love solving real-world problems through code
+🚀 Always exploring innovative ideas and solving real-world problems
 
-🚀 Always building projects that create impact
-
-🌱 Currently learning
+📚 Currently learning
 
 - Generative AI
+- AI Agents
 - Large Language Models
-- Computer Vision
-- Backend Development
-- Cloud Deployment
+- Cloud Computing
+- Advanced Backend Development
 
-⚡ Fun Fact
+🎯 Career Goal
 
-> "I don't just write code—I build solutions."
+Become a Software Engineer specializing in AI-powered products that create meaningful impact.
 
 ---
 
 # 🚀 Tech Stack
 
-### Languages
+### Programming Languages
 
 <p>
 
@@ -60,15 +62,19 @@
 
 </p>
 
-### Frontend
+---
+
+### Frontend Development
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,bootstrap,nextjs"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap"/>
 
 </p>
 
-### Backend
+---
+
+### Backend Development
 
 <p>
 
@@ -76,7 +82,9 @@
 
 </p>
 
-### Database
+---
+
+### Databases
 
 <p>
 
@@ -84,7 +92,9 @@
 
 </p>
 
-### AI / ML
+---
+
+### AI & Machine Learning
 
 <p>
 
@@ -92,93 +102,138 @@
 
 </p>
 
-### Tools
+---
+
+### Tools & Platforms
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,linux"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,postman"/>
 
 </p>
 
 ---
 
-# 🌟 What I Do
+# 💻 Developer Mindset
 
-```text
-💡 Artificial Intelligence
-
-████████████████████░░░░ 85%
-
-🤖 Machine Learning
-
-███████████████████░░░░░ 80%
-
-🌐 Full Stack Development
-
-█████████████████████░░░ 88%
-
-📊 Data Science
-
-██████████████████░░░░░░ 75%
-
-☁ Cloud Computing
-
-███████████████░░░░░░░░░ 65%
+```cpp
+while(success != true)
+{
+    Learn();
+    Build();
+    Debug();
+    Improve();
+}
 ```
 
+> **"Consistency transforms small improvements into remarkable achievements."**
+
 ---
 
+# 🌟 What Drives Me
+
+✔ Building AI-powered applications
+
+✔ Solving challenging programming problems
+
+✔ Learning modern technologies
+
+✔ Creating impactful software
+
+✔ Collaborating with developers worldwide
+
+✔ Contributing to Open Source
+
+---
 # 🚀 Featured Projects
 
-## 🤖 AI-Based Breast Cancer Stage Prediction
+<table>
+<tr>
+<td width="50%">
 
-🧠 Deep Learning Model for Cancer Detection
+### 🩺 AI-Based Breast Cancer Stage Prediction
 
-**Tech**
+AI-powered image classification system for predicting breast cancer stages using deep learning.
 
-Python • TensorFlow • OpenCV • CNN
+**Tech Stack**
+
+`Python` `TensorFlow` `OpenCV` `CNN`
+
+**Highlights**
+
+- Deep Learning Model
+- Medical Image Classification
+- High Accuracy Prediction
+
+</td>
+
+<td width="50%">
+
+### 🛡️ Smart Helmet System
+
+AI + IoT based helmet that enhances rider safety through real-time monitoring.
+
+**Tech Stack**
+
+`Python` `IoT` `GPS` `GSM`
+
+**Highlights**
+
+- Accident Detection
+- Emergency Alerts
+- Live Location Tracking
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 🐄 Image-Based Breed Recognition
+
+Deep learning application for cattle and buffalo breed classification.
+
+**Tech Stack**
+
+`Python` `TensorFlow` `OpenCV`
+
+**Highlights**
+
+- Computer Vision
+- CNN Architecture
+- Image Recognition
+
+</td>
+
+<td width="50%">
+
+### 🌾 Rice Mill Management System
+
+A complete e-commerce platform for rice products with modern UI.
+
+**Tech Stack**
+
+`React` `Node.js` `MongoDB`
+
+**Highlights**
+
+- Online Ordering
+- Product Management
+- Secure Authentication
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛡 Smart Helmet System
-
-AI + IoT based Smart Helmet
-
-GPS • GSM • Accident Detection
-
----
-
-## 🐄 Image-Based Breed Recognition
-
-Deep Learning Classification
-
-TensorFlow • CNN • Computer Vision
-
----
-
-## 🌾 Rice Mill Management System
-
-Modern Full Stack Platform
-
-React • Node.js • MongoDB
-
----
-
-## 📊 Smart Expense Tracker
-
-Django Web Application
-
-Python • SQLite
-
----
-
-# 📈 GitHub Analytics
+# 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Karanya-CS&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Karanya-CS&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karanya-CS&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Karanya-CS&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -194,21 +249,96 @@ Python • SQLite
 
 ---
 
-# 📊 Contribution Graph
+# 📌 Current Focus
+
+```yaml
+Name        : Karanya C.S.
+Role        : AI & ML Student
+Based In    : Tamil Nadu, India
+
+Currently Learning:
+  - Generative AI
+  - AI Agents
+  - RAG
+  - Cloud Computing
+
+Working On:
+  - Full Stack Development
+  - AI Projects
+  - Machine Learning Applications
+
+Career Goal:
+  - AI Engineer
+  - Software Developer
+```
+
+---
+
+# ⚡ Coding Principles
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Karanya-CS&theme=tokyo-night&hide_border=true"/>
+| 💡 Principle | 🚀 Description |
+|--------------|----------------|
+| Clean Code | Writing readable and maintainable code |
+| Problem Solving | Finding efficient and scalable solutions |
+| Continuous Learning | Improving every day through practice |
+| Collaboration | Building better software together |
+| Innovation | Creating solutions that make an impact |
 
 </div>
 
 ---
 
-# 🏆 GitHub Trophies
+# 📈 Development Journey
+
+```text
+Artificial Intelligence      ████████████████████░   90%
+
+Machine Learning             ██████████████████░░   85%
+
+Full Stack Development       ███████████████████░   88%
+
+Problem Solving              ████████████████████   92%
+
+Database Design              █████████████████░░░   80%
+
+Cloud Computing              ██████████████░░░░░░   70%
+```
+
+---
+
+# 💼 Experience Mindset
+
+```python
+def developer():
+    while True:
+        learn()
+        build()
+        improve()
+        share_knowledge()
+
+developer()
+```
+
+> **"Great software isn't built overnight—it's crafted through continuous learning and consistent improvement."**
+
+---
+# 🏆 GitHub Achievements
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Karanya-CS&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Karanya-CS&theme=algolia&no-frame=true&no-bg=true&margin-w=12&margin-h=12&column=4"/>
+
+</div>
+
+---
+
+# 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Karanya-CS&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
@@ -224,121 +354,113 @@ Python • SQLite
 
 ---
 
-# 📚 Currently Learning
-
-- Large Language Models
-- LangChain
-- RAG
-- AI Agents
-- Prompt Engineering
-- Docker
-- Kubernetes
-- Cloud Deployment
-
----
-
 # 🎯 2026 Goals
 
-✅ 100+ GitHub Repositories
-
-✅ 1000+ Contributions
-
-✅ Open Source Contributions
-
-✅ Publish Research Papers
-
-✅ Build AI Products
-
-✅ Win National Hackathons
-
----
-
-# 💻 Coding Profiles
-
-<p align="center">
-
-<a href="#">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 🌎 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:yourmail@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-</p>
-
----
-
-# 💬 Quote
-
 <div align="center">
 
-> **"Dream. Design. Develop. Deploy. Repeat."**
+| 🎯 Goal | Status |
+|:--------|:------:|
+| 🚀 Build Real-World AI Applications | 🔄 |
+| 🌐 Contribute to Open Source | 🔄 |
+| 💻 Master Full Stack Development | 🔄 |
+| 🤖 Explore Generative AI & LLMs | 🔄 |
+| 📚 Publish Technical Articles | 🔄 |
+| 🏆 Participate in National Hackathons | 🔄 |
+| ⭐ Reach 1000+ GitHub Contributions | 🔄 |
+| ☁️ Learn Cloud Deployment | 🔄 |
 
 </div>
 
 ---
 
-# ⚡ Random Dev Quote
+# 🌍 Let's Connect
 
 <div align="center">
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOURMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/Karanya-CS">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-# 🎵 Spotify (Optional)
+# 💭 Developer Philosophy
 
-```md
-Connect Spotify using GitHub Actions
+<div align="center">
+
+> ### *"Code with purpose. Learn with curiosity. Build with passion."*
+
+</div>
+
+<br>
+
+```text
+"Every line of code is an opportunity to solve a problem,
+every project is a chance to learn,
+and every challenge is a step toward becoming a better developer."
 ```
 
 ---
 
-# ☕ Support
+# 📌 Beyond Coding
 
 <div align="center">
 
-If you like my work,
+🧠 Artificial Intelligence
 
-⭐ Star my repositories
+⚙️ Machine Learning
 
-🍴 Fork projects
+🌐 Full Stack Development
 
-🤝 Collaborate with me
+📊 Data Analytics
 
-🚀 Let's build something amazing together!
+☁️ Cloud Technologies
+
+🚀 Open Source
+
+💡 Innovation
 
 </div>
 
 ---
 
+# 📅 Daily Workflow
+
+```text
+☀️ Learn
+      ↓
+💻 Build
+      ↓
+🐞 Debug
+      ↓
+📚 Improve
+      ↓
+🚀 Deploy
+      ↓
+🔁 Repeat
+```
+
+---
+
+# 💙 Thank You for Visiting
+
 <div align="center">
 
-### Thanks for Visiting ❤️
+### ⭐ If you find my projects interesting, feel free to explore my repositories and connect with me!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,100:FC00FF&height=120&section=footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=20&duration=3500&pause=1000&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Happy+Coding!;Let's+Build+Something+Amazing!"/>
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:36D1DC,50:5B86E5,100:1E3C72"/>
 
 </div>
