@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:36D1DC,50:5B86E5,100:1E3C72&text=Karanya%20C.S.&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:36D1DC,50:5B86E5,100:1E3C72&text=Welcome to Github%20C.S.&fontColor=ffffff&fontSize=55&fontAlignY=38&animation=fadeIn"/>
 
 <h1>Hi 👋 I'm Karanya C.S.</h1>
 
